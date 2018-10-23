@@ -1,6 +1,6 @@
 # Welcome to the Spotify4Unity wiki!
 
-Check out the full Wiki index for relevant pages. Also check the F.A.Q page for any problems you might have
+Check out the full Wiki index for relevant pages. Also check [the F.A.Q page](Frequently-Asked-Questions-(F.A.Q)) for any problems you might have
 
 ## Quick Setup:
 
