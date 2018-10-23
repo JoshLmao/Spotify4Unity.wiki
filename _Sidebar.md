@@ -1,4 +1,5 @@
 * [Home](Home)
+* [FAQ](Frequently-Asked-Questions-(F.A.Q))
 * [Setup & Authentification](Setup-and-Authentication)
 * Main Classes:
     * [SpotifyService: Service Component](SpotifyService)
