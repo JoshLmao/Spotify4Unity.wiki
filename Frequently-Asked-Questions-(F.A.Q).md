@@ -4,6 +4,12 @@ This page will contain any questions I get asked that I might have missed or not
 
 ---
 
+#### "I've imported the package. Where do I start?"
+
+Read the quick setup [on the home page of the Wiki](Home)
+
+---
+
 #### "I'm getting this error 'The type or namespace name `SpotifyAPI' could not be found. Are you missing an assembly reference?' "
 
 You're missing the Spotify API .NET library .dll's. Make sure you add the latest release and all the necessary .dll's to your project's "/Plugins/" folder
