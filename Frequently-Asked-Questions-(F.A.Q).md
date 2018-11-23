@@ -14,6 +14,12 @@ You're missing the Spotify API .NET library .dll's. Make sure you add the latest
 
 ---
 
+#### "I'm getting errors about not being on the correct c# version"
+
+You haven''t set the correct framework version inside Unity. Enter the Project Settings and change the Scripting Runtime Version to use .NET 4.6. [More info here](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html)
+
+---
+
 #### "I'm recieving this error 'Won't be able to connect to WebAPI since needed information is missing!' "
 
 You are missing required information for the Spotify Service class to work. Make sure you've filled in the  correct Client ID and Secret ID. _[Refer to this page](Setup-and-Authentication)_
