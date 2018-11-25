@@ -1,0 +1,20 @@
+# Purpose
+
+This helper class is designed for creating and populating **a vertical** list in UI
+
+# Properties
+
+* _GameObject_ m_prefab - The prefab to use that represents one element in the list
+* _RectTransform_ m_resizeCanvas - The Rect that will hold all instantiated prefabs and will also be used to resize it's height to show all liste elements
+* _ScrollRect_ m_scrollRect - The ScrollRect that will control scrolling for the list
+* _float_ m_uiSpacingY - The amount of pixels inbetween each prefab element
+* _bool_ m_optimiseList - Should the list be optimized (by disabling each element that isn't visible to the user)
+* _MovementType_ m_scrollType - The type of movement for the ScrollRect
+
+# Override Methods
+
+* SetPrefabInfo(_GameObject_ instantiatedPrefab, _T_ data)
+
+Overriding this method to set each UI element to it's associated data type. _GameObject_ is the current _GameObject_ element in the list. _T_ data is the custom data object for that element.
+
+An example of how to use this class can be found in the [_ExampleTracksController_](ExampleTracksControl) script
