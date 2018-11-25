@@ -13,6 +13,14 @@ This helper class is designed for creating and populating **a vertical** list in
 
 # Override Methods
 
+* UpdateUI(_List<ListElementT>_ dataList)
+
+The main method used to populate the list. **Shouldn't be overridden unless you want to completly rewite it** 🤷‍♂️
+
 * SetPrefabInfo(_GameObject_ instantiatedPrefab, _T_ data)
 
 Overriding this method to set each UI element to it's associated data type. _GameObject_ is the current _GameObject_ element in the list. _T_ data is the custom data object for that element.
+
+* OnUIUpdateFinished()
+
+Empty callback method for when all of the list has finished updating. Can be used and overridden
