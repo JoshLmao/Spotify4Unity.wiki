@@ -6,8 +6,8 @@
     * [SpotifyUIBase UI base class](SpotifyUIBase)
     * [Event Manager](Event-Manager)
     * [Analysis: Spotify4Unity's Optional Logging](Analysis)
-    * [ItemsControlBase<T>: Helper class for procedural vertical lists](ItemsControlBase<T>)
-    * [AcrossListBase<T>: Helper class for procedural horizontal-vertical lists](AcrossListBase<T>)
+    * [ItemsControlBase<T>: Helper class for procedural vertical lists](ItemsControlBase-(T))
+    * [AcrossListBase<T>: Helper class for procedural horizontal-vertical lists](AcrossListBase-(T))
 * [Examples](Examples)
     * [ExamplePlayerController:](ExamplePlayerController) Simple Player control
     * [ExamplePlaylistController:](ExamplePlaylistController) Displays all playlists
