@@ -1,6 +1,6 @@
 # Purpose
 
-This helper class is designed for creating and populating **a vertical** list in UI
+This helper class is designed for creating and populating **a vertical** list in UI. When inheriting this, _T_ should be your custom data object you want to use to populate the list. An example of how to use this class can be found in the [_ExampleTracksController_](ExampleTracksControl) script
 
 # Properties
 
@@ -16,5 +16,3 @@ This helper class is designed for creating and populating **a vertical** list in
 * SetPrefabInfo(_GameObject_ instantiatedPrefab, _T_ data)
 
 Overriding this method to set each UI element to it's associated data type. _GameObject_ is the current _GameObject_ element in the list. _T_ data is the custom data object for that element.
-
-An example of how to use this class can be found in the [_ExampleTracksController_](ExampleTracksControl) script
