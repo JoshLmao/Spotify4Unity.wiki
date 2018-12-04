@@ -5,3 +5,4 @@ Check out the example UI controls. All these are examples of all the code you sh
 - [ExampleTracksController](ExampleTracksControl)
 - [ExampleUserController](ExampleUserController)
 - [ExampleDevicesController](ExampleDevicesController)
+- [ExampleSearchController](ExampleSearchController)
