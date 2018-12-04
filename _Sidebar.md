@@ -14,4 +14,5 @@
     * [ExampleTracksControl:](ExampleTracksControl) Displays all saved tracks
     * [ExampleUserController:](ExampleUserController) Displays all User Information
     * [ExampleDevicesController:](ExampleDevicesController) Displays all Spotify Devices
+    * [ExampleSearchController:](ExampleSearchController) Search Spotify and display results
 * [UI Theming](Theming)
