@@ -1,6 +1,9 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions-(F.A.Q))
 * [Setup & Authentification](Setup-and-Authentication)
+* Features:
+    * [Queueing](Queueing)
+    * [Update Loop](Update-Loop)
 * Main Classes:
     * [SpotifyService: Service Component](SpotifyService)
     * [SpotifyUIBase UI base class](SpotifyUIBase)
