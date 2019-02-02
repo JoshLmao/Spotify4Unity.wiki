@@ -4,6 +4,7 @@
 * Features:
     * [Queueing](Queueing)
     * [Update Loop](Update-Loop)
+    * [Token Saving](Token-Saving)
 * Main Classes:
     * [SpotifyService: Service Component](SpotifyService)
     * [SpotifyUIBase UI base class](SpotifyUIBase)
