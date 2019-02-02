@@ -1,5 +1,5 @@
 * [Home](Home)
-* [FAQ](Frequently-Asked-Questions-(F.A.Q))
+* [FAQ](Frequently-Asked-Questions)
 * [Setup & Authentification](Setup-and-Authentication)
 * Features:
     * [Queueing](Queueing)
@@ -10,8 +10,8 @@
     * [SpotifyUIBase UI base class](SpotifyUIBase)
     * [Event Manager](Event-Manager)
     * [Analysis: Spotify4Unity's Optional Logging](Analysis)
-    * [ItemsControlBase<T>: Helper class for procedural vertical lists](ItemsControlBase-(T))
-    * [AcrossListBase<T>: Helper class for procedural horizontal-vertical lists](AcrossListBase-(T))
+    * [ItemsControlBase<T>: Helper class for procedural vertical lists](ItemsControlBase)
+    * [AcrossListBase<T>: Helper class for procedural horizontal-vertical lists](AcrossListBase)
 * [Examples](Examples)
     * [ExamplePlayerController:](ExamplePlayerController) Simple Player control
     * [ExamplePlaylistController:](ExamplePlaylistController) Displays all playlists
