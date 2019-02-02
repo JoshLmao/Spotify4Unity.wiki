@@ -23,3 +23,10 @@ You haven''t set the correct framework version inside Unity. Enter the Project S
 #### "I'm recieving this error 'Won't be able to connect to WebAPI since needed information is missing!' "
 
 You are missing required information for the Spotify Service class to work. Make sure you've filled in the  correct Client ID and Secret ID. _[Refer to this page](Setup-and-Authentication)_
+
+---
+
+
+#### "How do I create a script from scratch to use the SpotifyAPI?"
+
+Check out [this page](Coding-Your-Own-Script) for information on using Spotify API calls
