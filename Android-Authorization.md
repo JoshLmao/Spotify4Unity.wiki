@@ -26,7 +26,7 @@ Also, before starting, you will need to have two bits of information. A **namesp
 ![](https://i.imgur.com/o2H0EL3.png)
 7. Go to Project -> Properties -> Java Build Path -> Add External JARs... and navigate to your Unity install location and then select the **"\UnityInstallFolder\Editor\Data\PlaybackEngines\AndroidPlayer\Variations\il2cpp\Release\Classes\classes.jar"** file. Then "Apply and Close"
 ![](https://i.imgur.com/tXj8XIK.png)
-8. Navigate to the one .java file that is created in your project and paste into there the code from [/AndroidAuth/ExampleJava.java](https://github.com/JoshLmao/Spotify4Unity/blob/master/AndroidAuth/ExampleJava.java). You CAN copy and paste the whole file, however you need to restore your package name and your class name
+8. Navigate to the one .java file that is created in your project and paste into there the code from [/AndroidAuth/ExampleJava.java](https://github.com/JoshLmao/Spotify4Unity/blob/master/android_auth/ExampleClass.java). You CAN copy and paste the whole file, however you need to restore your package name and your class name
 9. If there are no errors, navigate to the build folder for the project and copy the outputted .jar file and paste it into your Unity project under "/Assets/Plugins/Android/"
 10. Create another file next to the pasted .jar and called it "AndroidManifest.xml" and paste in the following code
 ```
