@@ -20,9 +20,10 @@ Also, before starting, you will need to have two bits of information. A **namesp
 2. **Package Name** needs to be set to the **same namespace** used for the Package Name in Unity. So if in Unity you have "com.JoshLmao.Spotify4Unity" then put "com.JoshLmao.Spotify4Unity" here.
 3. Fill in Application Name (and Project Name) with the **Application Name**
 ![](https://i.imgur.com/B98CxuM.png)
-4. Click "Next ->" and make sure "Mark this project as a library" is checked
-5. Click "Next ->" until you can select "Blank Activity" and click "Next ->"
-6. Set **Activity Name** to the Application Name on Step 3 and click **Finish**
+4. Click "Next ->" and make sure "Mark this project as a library" is checked and uncheck "Create custom launcher icon" and "Create activity" and then click "Finish"
+5. Expand the new created project in the "Package Explorer" and right click on the "src" folder and select "New", "Class"
+6. Set "Package:" to be your **Namespace** and set "Name" to your **Application Name**
+![](https://i.imgur.com/o2H0EL3.png)
 7. Go to Project -> Properties -> Java Build Path -> Add External JARs... and navigate to your Unity install location and then select the **"\UnityInstallFolder\Editor\Data\PlaybackEngines\AndroidPlayer\Variations\il2cpp\Release\Classes\classes.jar"** file. Then "Apply and Close"
 ![](https://i.imgur.com/tXj8XIK.png)
 8. Navigate to the one .java file that is created in your project and paste into there the code from [/AndroidAuth/ExampleJava.java](https://github.com/JoshLmao/Spotify4Unity/blob/master/AndroidAuth/ExampleJava.java). You CAN copy and paste the whole file, however you need to restore your package name and your class name
