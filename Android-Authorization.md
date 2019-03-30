@@ -50,4 +50,4 @@ Also, before starting, you will need to have two bits of information. A **namesp
 ```
 11. Finally, rename line 4 and line 10 which says ".APPLICATIONNAME" and "SCHEMENAME" to yours, **but keep the full stop at the start of ".MYAPPLICATIONNAME"**
 
-The process might seem a little complicated but isn't too hard.
+The process might seem a little complicated but isn't too hard. Also, if you're finding my instructions hard, there is also [the original post here](http://oferei.com/2013/06/serverless-instagram-authentication/) on how to do it but in a different order and more generic
