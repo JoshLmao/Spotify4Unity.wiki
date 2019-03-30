@@ -1,4 +1,4 @@
-As of v1.3, you're able to use Spotify connectivity on Android, however it comes with some caveats, listen below
+As of v1.3, you're able to use Spotify connectivity on Android, however it comes with some caveats, listed below
 
 * **You will have to reauthorize with Spotify every 60 minutes**! This is because we are using the Implicit Grant authorization flow which only gets one Spotify token which expires after a certain amount of time.
 * **You need to build a .jar file which requires using Eclipse & the Android SDK**. There might be other ways to create the .jar file but the method below will need them
