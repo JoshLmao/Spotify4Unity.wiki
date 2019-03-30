@@ -5,6 +5,9 @@
     * [Queueing](Queueing)
     * [Update Loop](Update-Loop)
     * [Token Saving](Token-Saving)
+* Authorization:
+    * [PC/Web](PC-Authorization)
+    * [Android](Android-Authorization)
 * Main Classes:
     * [SpotifyService: Service Component](SpotifyService)
     * [SpotifyUIBase UI base class](SpotifyUIBase)
