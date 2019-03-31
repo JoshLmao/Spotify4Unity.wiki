@@ -5,7 +5,6 @@
     * [PC](PC-Setup)
     * [Android](Android-Setup)
 * Authorization:
-    * [PC/Web](PC-Authorization)
     * [Android](Android-Authorization)
 * Features:
     * [Queueing](Queueing)
