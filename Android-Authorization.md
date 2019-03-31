@@ -8,6 +8,8 @@ Also, before starting, you will need to have two bits of information. A **namesp
 * **Application Name:** "Spotify4Unity"
 * **Application Scheme:** "Spotify4UnityScheme"
 
+## Steps
+
 1. Open Eclipse, click New, click Project and select **Android Application Project** (Can't see it? Eclipse isn't set up right)
 2. **Package Name** needs to be set to the **same namespace** used for the Package Name in Unity. So if in Unity you have "com.JoshLmao.Spotify4Unity" then put "com.JoshLmao.Spotify4Unity" here.
 3. Fill in Application Name (and Project Name) with the **Application Name**
