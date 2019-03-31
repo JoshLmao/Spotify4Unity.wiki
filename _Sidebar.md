@@ -1,6 +1,9 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions)
 * [Setup & Authentification](Setup-and-Authentication)
+* Setup:
+    * [PC](PC-Setup)
+    * [Android](Android-Setup)
 * Features:
     * [Queueing](Queueing)
     * [Update Loop](Update-Loop)
