@@ -1,6 +1,6 @@
 YouTube video: **In Progress**
 
-Before starting these, make sure you [follow the Quick Start guide](https://github.com/JoshLmao/Spotify4Unity/wiki#quick-setup) to import the package and setup Unity to work. Also, make sure Eclipse is configured with the Android SDK tools, [guide how to here](https://www.instructables.com/id/How-To-Setup-Eclipse-for-Android-App-Development/)
+Before starting these, make sure you [follow the Quick Start guide](https://github.com/JoshLmao/Spotify4Unity/wiki#quick-setup) to import the package and setup Unity to work. Also, make sure [Eclipse](https://www.eclipse.org/) is configured with the [Android SDK tools](https://developer.android.com/studio), [guide how to here](https://www.instructables.com/id/How-To-Setup-Eclipse-for-Android-App-Development/)
 
 Also, before starting, you will need to have two bits of information. A **namespace**, an **application name** and an **application scheme**. You need a UNIQUE scheme. Here are some example ones
 
