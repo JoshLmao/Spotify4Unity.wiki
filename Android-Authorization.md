@@ -1,11 +1,3 @@
-As of v1.3, you're able to use Spotify connectivity on Android, however it comes with some caveats, listed below
-
-* **You will have to reauthorize with Spotify every 60 minutes**! This is because we are using the Implicit Grant authorization flow which only gets one Spotify token which expires after a certain amount of time.
-* **You need to build a .jar file which requires using Eclipse & the Android SDK**. There might be other ways to create the .jar file but the method below will need them
-
-
-## Instructions
-
 YouTube video: **In Progress**
 
 Before starting these, make sure you [follow the Quick Start guide](https://github.com/JoshLmao/Spotify4Unity/wiki#quick-setup) to import the package and setup Unity to work. Also, make sure Eclipse is configured with the Android SDK tools, [guide how to here](https://www.instructables.com/id/How-To-Setup-Eclipse-for-Android-App-Development/)
