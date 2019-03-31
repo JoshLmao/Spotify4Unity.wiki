@@ -2,13 +2,16 @@
 
 Before adding any components and scripts, you should create a Client ID needed to use the Web API side of the plugin. Visit https://developer.spotify.com/dashboard/applications and register an ID. 
 
-Once created, you only need to add "http://localhost:{portNumber}" to the "Redirect URIs" section of the settings, where {portNumber} is the port used on the "SpotifyService" component added later on
+Once created, you need to set the redirect url
 
-![](https://i.imgur.com/922omMx.png)
+* **For PC:** Add "http://localhost:{portNumber}" where {portNumber} is the port used on the "SpotifyService" component added later on
+* **For Android:** Add your Android scheme here, then "://" and add an additional unique path. For example "spotify4unityscheme://oath/callback/spotify/"
+
+![PC Example screenshot](https://i.imgur.com/922omMx.png)
 
 # Unity Setup
 
-After adding all the assets needed, the only requirement of these scripts is for a constant game object with the "SpotifyService" script attached
+After adding all the assets needed, the only requirement of these scripts is for a constant game object with the relevent service script attached
 
 After that, you can create any UI and obtain all the information you need by inheriting any script from the "SpotifyUIBase" class. 
 
