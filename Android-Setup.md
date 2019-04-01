@@ -11,4 +11,4 @@ As of v1.3, you're able to use Spotify connectivity on Android, however it comes
 3. Complete the [Android Authorization guide](Android-Authorization) on setting up the serverless redirect to your Android app
 4. Drag the "AndroidSpotifyService" script onto any Game Object in your scene
     - **Insert your client id, scheme and Redirect url into the Inspector for the script** ([Read this page](Setup-and-Authentication) for more info on this)
-5. All complete! Try dragging in an example prefab and try it out
+5. All complete! Try loading the Android scene, fill in your details in the Android Service and built it to try it out
