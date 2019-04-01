@@ -1,4 +1,4 @@
-YouTube video: **In Progress**
+**YouTube video:** [Spotify4Unity Android Guide](https://youtu.be/VE88wdOR5Ys)
 
 Before starting these, make sure you [follow the Quick Start guide](https://github.com/JoshLmao/Spotify4Unity/wiki#quick-setup) to import the package and setup Unity to work. Also, make sure [Eclipse](https://www.eclipse.org/) is configured with the [Android SDK tools](https://developer.android.com/studio), [guide how to here](https://www.instructables.com/id/How-To-Setup-Eclipse-for-Android-App-Development/)
 
