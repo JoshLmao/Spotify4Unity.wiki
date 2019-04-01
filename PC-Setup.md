@@ -1,7 +1,9 @@
 # PC Steps
 
+**Note:** You can also skip Step 2 if you're using v1.2 and above, the required .dll's will be packaged
+
 1. Add the [Spotify4Unity UnityPackage](https://assetstore.unity.com/packages/tools/integration/spotify4unity-ui-tools-spotify-authorization-129028) into your project
-2.  (v1.1 and lower) Add [SpotifyAPI-NET's latest release](https://github.com/JohnnyCrazy/SpotifyAPI-NET/releases) to your Unity project
+2.  Add [SpotifyAPI-NET's latest release](https://github.com/JohnnyCrazy/SpotifyAPI-NET/releases) to your Unity project
     - Last checked working version (04/12/18): **v3.1.1**
     - If the latest release doesn't contain .dll's, clone the repo and build the .dll's
 3. Make sure or change the project's [Scripting Runtime Version](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) to use the .NET 4.6 framework
