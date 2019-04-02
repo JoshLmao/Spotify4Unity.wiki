@@ -13,7 +13,7 @@ If you have any questions, check [the F.A.Q page](Frequently-Asked-Questions)
 * [PC](PC-Setup)
 * [Android](Android-Setup)
 
-### Setup Helpful Pages
+### Other Helpful Pages
 Also check out these useful pages relevent to the Quick Setup process
 
 * [Setup And Authentification](Setup-and-Authentication)
