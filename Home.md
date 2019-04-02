@@ -1,8 +1,12 @@
 # Welcome to the Spotify4Unity wiki! 
 
+Making communicating with Spotify easy! Spotify4Unity utilizes Spotify's WebAPI to allow you to control it from within Unity! However, playing and streaming music comes from the Spotify application. **This will not allow you to stream music directly through Unity!**
+
+On PC, Spotify4Unity uses the "Authorization Code" flow to validate once and never require validation again. However, Android uses the "Implicit Grant" auth flow which expires after 60 minutes.
+
 ### (Updated for v1.3)
 
-Check out the full Wiki index for relevant pages. Also check [the F.A.Q page](Frequently-Asked-Questions-(F.A.Q)) for any problems you might have
+If you have any questions, check [the F.A.Q page](Frequently-Asked-Questions)
 
 ## Quick Setup:
 
