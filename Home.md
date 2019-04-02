@@ -1,4 +1,18 @@
 # Welcome to the Spotify4Unity wiki! 
+<p align="right">
+  <a href="https://assetstore.unity.com/packages/tools/integration/spotify4unity-ui-tools-spotify-authorization-129028">
+    <img src="https://i.imgur.com/LFOGXkf.png" width="150px" align="right"></img>
+  </a>
+</p>
+<a href="https://twitter.com/JoshLmao">
+    <img src="https://img.shields.io/badge/twitter-JoshLmao-blue.svg?style=flat-square" alt="twitter"/>
+</a>
+<a href="https://github.com/joshLmao/spotify4Unity">
+    <img src="https://img.shields.io/badge/release-v1.3-green.svg?style=flat-square" alt="releases"/>
+</a>
+<a href="https://assetstore.unity.com/packages/tools/integration/spotify4unity-ui-tools-spotify-authorization-129028">
+    <img src="https://img.shields.io/badge/Review_S4U-Asset_Store-brightgreen.svg?style=flat-square" alt="releases"/>
+</a>
 
 Making communicating with Spotify easy! Spotify4Unity utilizes Spotify's WebAPI to allow you to control it from within Unity! However, playing and streaming music comes from the Spotify application. **This will not allow you to stream music directly through Unity!**
 
