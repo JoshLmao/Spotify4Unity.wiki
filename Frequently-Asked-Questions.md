@@ -1,7 +1,7 @@
 This page will contain any questions I get asked that I might have missed or not updated in the documentation.
 
 * [General Questions](#General-Questions)
-* [Android Questions](Frequently-Asked-Questions#Android)
+* [Android Questions](#Android)
 
 ---
 
