@@ -35,6 +35,12 @@ You are missing required information for the Spotify Service class to work. Make
 
 Check out [this page](Coding-Your-Own-Script) for information on using Spotify API calls
 
+# PC
+
+#### "Authentication doesn't work in my release build. How can I fix it?"
+
+Make sure you're "API Compatibility Level" in "Player Settings" is set to ".NET 4.x" and try again.
+
 # Android
 
 #### "I'm getting "Invalid Redirect Url" when I want to Connect to Spotify. What's wrong?"
