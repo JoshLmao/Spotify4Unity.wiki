@@ -22,4 +22,4 @@ To be able to debug inside the Editor, you will need to keep resupplying new Spo
 3. Click the "Authorize" button. Wait a you will have an error page inside your browser
 4. Copy the URL of the dead page in your browser and paste it inside the **"Debug Auth"** property on the Android Spotify Service script
 5. Check your URL contains a hash (#) after your Redirect URL otherwise it will not work. For example, **"http://localhost:4002/#access_token=*******"**
-6. You're done. Play and test it out
+6. When your authorization has expired, a message will display in the Console. Repeat steps 1-5
