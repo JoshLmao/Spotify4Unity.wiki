@@ -15,6 +15,8 @@ In this example, I would need to add **"spotify4unityscheme://oauth/callback/spo
 
 ![](https://i.imgur.com/8v92L8N.png)
 
+Thanks to [bennibayer](https://github.com/bennibayer) on Github for help in making this method easier
+
 ## Steps
 
 1. Create an AndroidManifest.xml file in the path "Assets/Plugins/Android/"
