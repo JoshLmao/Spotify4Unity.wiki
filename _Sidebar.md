@@ -4,8 +4,10 @@
 * Setup:
     * [PC](PC-Setup)
     * [Android](Android-Setup)
+    * [iOS](iOS-Setup)
 * Authorization:
     * [Android](Android-Authorization)
+    * [iOS](iOS-Authorization)
 * Features:
     * [Queueing](Queueing)
     * [Update Loop](Update-Loop)
