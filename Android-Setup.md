@@ -13,9 +13,9 @@ As of v1.3, you're able to use Spotify connectivity on Android, however it comes
     - **Insert your client id, scheme and Redirect url into the Inspector for the script** ([Read this page](Setup-and-Authentication) for more info on this)
 5. All complete! Try loading the Android scene, fill in your details in the Android Service and built it to try it out
 
-# Android Editor Debugging (>= v1.3.1)
+# Android Editor Debugging
 
-To be able to debug inside the Editor, you will need to keep resupplying new Spotify authorization every 60 minutes. However, this is easy to do. 
+**>= v.1.3.1** - To be able to debug inside the Editor, you will need to keep resupplying new Spotify authorization every 60 minutes. However, this is easy to do. 
 
 1. You will need to add another Redirect URL into your [Spotify Dashboard](https://developer.spotify.com/dashboard/) that will work on PC. For example, "http://localhost:4002"
 2. Insert your Redirect URL from step 1 into the **"Debug Redirect URL"** property on the Android Spotify Service.
