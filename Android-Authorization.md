@@ -58,4 +58,5 @@ Thanks to [bennibayer](https://github.com/bennibayer) on Github for help in maki
 ````
 3. Customize the second intent filter (line 23, "android:scheme" property) to have your custom scheme name
     - If you already have a manifest file, make sure you have an Intent Filter with your scheme and make sure your Activity Name (line 8 of the code above) is either the same as above or to the correct class to open your app
-4. Add your Scheme and Redirect URL suffix to the AndroidSpotifyService script
+4. Add your Scheme and Redirect URL suffix to the **"MobileSpotifyService"** script
+5. Change the platform of the **"MobileSpotifyService"** script to be Android
