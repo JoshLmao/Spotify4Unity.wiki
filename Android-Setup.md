@@ -9,8 +9,9 @@ As of v1.3, you're able to use Spotify connectivity on Android, however it comes
 1. Download and Import the Spotify4Unity package
 2. Make sure to change the project's [Scripting Runtime Version](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) to use the .NET 4.6 framework, if it isn't already
 3. Complete the [Android Authorization guide](Android-Authorization) on setting up the serverless redirect to your Android app
-4. Drag the "AndroidSpotifyService" script onto any Game Object in your scene
+4. Drag the "MobileSpotifyService" script onto any Game Object in your scene
     - **Insert your client id, scheme and Redirect url into the Inspector for the script** ([Read this page](Setup-and-Authentication) for more info on this)
+    - Set the Platform to be **Android**
 5. All complete! Try loading the Android scene, fill in your details in the Android Service and built it to try it out
 
 # Android Editor Debugging
