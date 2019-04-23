@@ -1,4 +1,4 @@
-iOS support comes with v1.4 of Spotify4Unity. However, iOS comes with more setup than Android but isn't complicated. The main things you need to do are
+iOS support comes with v1.4 of Spotify4Unity. However, iOS comes with more setup than Android but isn't complicated.
 
 ## Steps
 
