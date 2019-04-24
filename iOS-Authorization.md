@@ -29,7 +29,9 @@ In this example, I would need to add **"spotify4unityscheme://oauth/callback/spo
     - **WHEN IMPORTING**, only import the **"AOT"** folder of the asset since we only need that one.
 8. Click on the imported **"JsonDotNet/Assemblies/AOT/Newtonsoft.json"** and select the "Include Platforms" to be for iOS only
 ![Json.NET for Unity - Only tick iOS](https://i.imgur.com/szrf8Uo.png)
-9. Finally, set the **"Platform"** property of the **"MobileSpotifyService"** to be iOS
+9. Set the **"Platform"** property of the **"MobileSpotifyService"** to be iOS
+10. Set your **"Scheme"** and **"Redirect URL Suffix"** to yours on the **"MobileSpotifyService"**
+    - The Scheme and Redirect URL suffix get combined into "Scheme://RedirectURLSuffix". This should match the Redirect URL in your Spotify Dashboard
 
 That's all it takes. A couple of simple changes. If you need any help, feel free to ask me over on Twitter 😉 [@JoshLmao](https://twitter.com/JoshLmao)
 
