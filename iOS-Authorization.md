@@ -14,10 +14,16 @@ In this example, I would need to add **"spotify4unityscheme://oauth/callback/spo
 1. Switch your Build Settings to iOS
 2. Open your Player Settings and find the **"Supported URL Schemes"** property. Insert your **Scheme** here
 3. Create a new file at the path **"/Assets/Plugins/iOS/"** called **"Spotify4UnityDelegate.mm"**
-4. Open the file with any text editor. Copy and paste the code from the [ios_auth/Spotify4UnityDelegate.mm](https://github.com/JoshLmao/Spotify4Unity/blob/master/ios_auth/Spotify4UnityDelegate.mm) file ([or the code below](#Spotify4UnityDelegate.mm)) into your file.
+4. Open the file with any text editor. Copy and paste the code from any of the options below into your file.
+    - From below [Spotify4UnityDelegate.mm](#Spotify4UnityDelegate.mm)
+    - From "../Spotify4Unity/Plugins/iOS/ExampleSpotify4UnityDelegate.txt"
+    - From [ios_auth/Spotify4UnityDelegate.mm](https://github.com/JoshLmao/Spotify4Unity/blob/master/ios_auth/Spotify4UnityDelegate.mm)
 5. Create another file in **"Assets/Plugins/iOS/"** called **"link.xml"**
     - **Note:** This file can be places anywhere. Also, if you have another **"link.xml"**, Unity will merge both for you
-6. Open the file with any text editor. Copy and paste the code from the [ios_auth/link.xml](https://github.com/JoshLmao/Spotify4Unity/blob/master/ios_auth/link.xml) file ([or the code below](#link.xml)) into your file
+6. Open the file with any text editor. Copy and paste the code from any of the options below into your file
+    - From below [Link.xml](#link.xml)
+    - From "../Spotify4Unity/Plugins/iOS/ExampleLink.txt"
+    - From [ios_auth/link.xml](https://github.com/JoshLmao/Spotify4Unity/blob/master/ios_auth/link.xml)
 7. Import the [Json.NET](https://assetstore.unity.com/packages/tools/input-management/json-net-for-unity-11347) package from the Asset Store
     - **WHEN IMPORTING**, only import the **"AOT"** folder of the asset since we only need that one.
 8. Click on the imported **"JsonDotNet/Assemblies/AOT/Newtonsoft.json"** and select the "Include Platforms" to be for iOS only
