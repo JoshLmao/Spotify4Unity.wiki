@@ -16,4 +16,11 @@ As of v1.4, Spotify4Unity supports iOS. Just like on Android, the process of aut
 
 # Edior Debugging
 
-ToDo
+To be able to debug inside the Editor, you will need to keep resupplying new Spotify authorization every 60 minutes. However, this is easy to do. 
+
+1. You will need to add another Redirect URL into your [Spotify Dashboard](https://developer.spotify.com/dashboard/) that will work on PC. For example, "http://localhost:4002"
+2. Insert your Redirect URL from step 1 into the **"Debug Redirect URL"** property on the Mobile Spotify Service.
+3. Click the **"Authorize"** button. Wait a little and then you will have an error page inside your browser
+4. Copy the URL of the dead page in your browser and paste it inside the **"URL Authentification"** property on the **"Mobile Spotify Service"** script
+5. Check your URL contains a hash (#) after your Redirect URL otherwise it will not work. For example, "http://localhost:4002/#access_token=abcdefg123456......."
+6. When your authorization has expired, a message will display in the Console. **Repeat steps 1-5**
