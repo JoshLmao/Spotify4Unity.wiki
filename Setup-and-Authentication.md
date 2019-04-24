@@ -5,7 +5,7 @@ Before adding any components and scripts, you should create a Client ID needed t
 Once created, you need to set the redirect url
 
 * **For PC:** Add "http://localhost:{portNumber}" where {portNumber} is the port used on the "SpotifyService" component added later on
-* **For Android:** Add your Android scheme here, then "://" and add an additional unique path. For example "spotify4unityscheme://oath/callback/spotify/"
+* **For Android & iOS:** Add your scheme here, then "://" and add an additional unique path. For example "spotify4unityscheme://oath/callback/spotify/"
 
 ![PC Example screenshot](https://i.imgur.com/922omMx.png)
 
