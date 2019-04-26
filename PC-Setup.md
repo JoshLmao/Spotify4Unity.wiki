@@ -1,5 +1,3 @@
-# PC Steps
-
 **Note:** You can also skip Step 2 if you're using v1.2 and above, the required .dll's will be packaged
 
 1. Add the [Spotify4Unity UnityPackage](https://assetstore.unity.com/packages/tools/integration/spotify4unity-ui-tools-spotify-authorization-129028) into your project
