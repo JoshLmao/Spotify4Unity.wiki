@@ -15,7 +15,7 @@
     * [Accessing the full SpotifyWebAPI](Full-Spotify-Web-API)
 * Main Classes:
     * [SpotifyService: Service Component](SpotifyService)
-    * [MobileSpotifyService](MobileSpotifyService)
+    * [MobileSpotifyService: Service Component](MobileSpotifyService)
     * [SpotifyUIBase UI base class](SpotifyUIBase)
     * [Event Manager](Event-Manager)
     * [Analysis: Spotify4Unity's Optional Logging](Analysis)
