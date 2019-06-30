@@ -18,7 +18,7 @@ Making communicating with Spotify easy! Spotify4Unity utilizes Spotify's WebAPI 
 
 On PC, Spotify4Unity uses the "Authorization Code" flow to validate once and never require validation again. However, Android uses the "Implicit Grant" auth flow which expires after 60 minutes.
 
-### Updated for v1.4.4 (13/06/19)
+### Updated for v1.4.5 (13/06/19)
 
 If you have any questions, check [the F.A.Q page](Frequently-Asked-Questions)
 
@@ -33,5 +33,6 @@ Also check out these useful pages relevent to the Quick Setup process
 
 * [Setup And Authentification](Setup-and-Authentication)
 * [Spotify Service](SpotifyService)
+* [Mobile Spotify Service](MobileSpotifyService)
 * [UI Prefabs:](Examples)
     * [ExamplePlayerController](ExamplePlayerController)
