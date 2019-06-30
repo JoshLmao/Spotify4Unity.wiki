@@ -1,0 +1,15 @@
+The MobileSpotifyService is the service you need for interacting with the Spotify web API on mobile. In the mobile service, you will need to refresh authorization after an hour
+
+For this service, you need to supply:
+* **Platform **- The platform you're building for. Make sure you follow the correct Authorization flow ([iOS](https://github.com/JoshLmao/Spotify4Unity/wiki/iOS-Authorization), [Android](https://github.com/JoshLmao/Spotify4Unity/wiki/Android-Authorization))
+* **Client ID** - The client id of your Spotify application, found in the [Spotify Dashboard](https://developer.spotify.com/dashboard/)
+* **Scheme **- The scheme of your application, usually your app/game name
+* **Redirect URL Suffix** - Part of the redirect url, used after the scheme in the deep linking process. The full redirect url will be "scheme://redirectUrlSuffix"
+* **Auto Connect** - Should the service automatically connect on start
+* **Reuse Auth Token** - Should the service reuse a previous auth token
+* **Auto Reauthorize** - Should the service automatically get new authorization from the user before it runs out
+* **Connection Timeout (s)** - Time in seconds before giving up the attempt to get authorization from the user
+* **Update Frequence (ms)** - Amount of milliseconds inbetween each internal update monitoring the playback (More info [here](Update-Loop))
+* **Editor Debug Authorization** - [More Info](https://github.com/JoshLmao/Spotify4Unity/wiki/Android-Setup#android-editor-debugging)
+
+![](https://i.imgur.com/dJFan4G.png)
