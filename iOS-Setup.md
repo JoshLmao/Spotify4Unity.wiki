@@ -14,7 +14,7 @@ As of v1.4, Spotify4Unity supports iOS. Just like on Android, the process of aut
     - Set the **"Platform"** to be iOS
 5. All complete! Build the project and test it out
 
-# Edior Debugging
+# Editor Debugging
 
 To be able to debug inside the Editor, you will need to keep resupplying new Spotify authorization every 60 minutes. However, this is easy to do. 
 
