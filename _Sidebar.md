@@ -14,8 +14,8 @@
     * [Token Saving](Token-Saving)
     * [Accessing the full SpotifyWebAPI](Full-Spotify-Web-API)
 * Main Classes:
-    * [SpotifyService: Service Component](SpotifyService)
-    * [MobileSpotifyService: Service Component](MobileSpotifyService)
+    * [SpotifyService: PC Service Component](SpotifyService)
+    * [MobileSpotifyService: Mobile Service Component](MobileSpotifyService)
     * [SpotifyUIBase UI base class](SpotifyUIBase)
     * [Event Manager](Event-Manager)
     * [Analysis: Spotify4Unity's Optional Logging](Analysis)
