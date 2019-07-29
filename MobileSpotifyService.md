@@ -1,6 +1,6 @@
 The MobileSpotifyService is the service you need for interacting with the Spotify web API on mobile. In the mobile service, you will need to refresh authorization after an hour
 
-##### iOS Note
+### iOS Note
 
 If you are targeting iOS, make sure the "iOS Bridge" component is next to the MobileSpotifyService. The editor should automatically add/remove it for you
 
