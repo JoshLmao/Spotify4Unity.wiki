@@ -1,9 +1,13 @@
 The MobileSpotifyService is the service you need for interacting with the Spotify web API on mobile. In the mobile service, you will need to refresh authorization after an hour
 
+##### iOS Note
+
+If you are targeting iOS, make sure the "iOS Bridge" component is next to the MobileSpotifyService. The editor should automatically add/remove it for you
+
 For this service, you need to supply:
-* **Platform **- The platform you're building for. Make sure you follow the correct Authorization flow ([iOS](https://github.com/JoshLmao/Spotify4Unity/wiki/iOS-Authorization), [Android](https://github.com/JoshLmao/Spotify4Unity/wiki/Android-Authorization))
+* **Platform** - The platform you're building for. Make sure you follow the correct Authorization flow ([iOS](https://github.com/JoshLmao/Spotify4Unity/wiki/iOS-Authorization), [Android](https://github.com/JoshLmao/Spotify4Unity/wiki/Android-Authorization))
 * **Client ID** - The client id of your Spotify application, found in the [Spotify Dashboard](https://developer.spotify.com/dashboard/)
-* **Scheme **- The scheme of your application, usually your app/game name
+* **Scheme** - The scheme of your application, usually your app/game name
 * **Redirect URL Suffix** - Part of the redirect url, used after the scheme in the deep linking process. The full redirect url will be "scheme://redirectUrlSuffix"
 * **Auto Connect** - Should the service automatically connect on start
 * **Reuse Auth Token** - Should the service reuse a previous auth token
