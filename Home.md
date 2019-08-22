@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/twitter-JoshLmao-blue.svg?style=flat-square" alt="twitter"/>
 </a>
 <a href="https://github.com/joshLmao/spotify4Unity">
-    <img src="https://img.shields.io/badge/release-v1.4.6-green.svg?style=flat-square" alt="releases"/>
+    <img src="https://img.shields.io/badge/release-v1.4.7-green.svg?style=flat-square" alt="releases"/>
 </a>
 <a href="https://assetstore.unity.com/packages/tools/integration/spotify4unity-ui-tools-spotify-authorization-129028">
     <img src="https://img.shields.io/badge/Review_S4U-Asset_Store-brightgreen.svg?style=flat-square" alt="releases"/>
@@ -18,7 +18,7 @@ Making communicating with Spotify easy! Spotify4Unity utilizes Spotify's WebAPI 
 
 On PC, Spotify4Unity uses the "Authorization Code" flow to validate once and never require validation again. However, Android uses the "Implicit Grant" auth flow which expires after 60 minutes.
 
-### Updated for v1.4.6 (28/07/19)
+### Updated for v1.4.7 (23/08/19)
 
 If you have any questions, check [the F.A.Q page](Frequently-Asked-Questions)
 
@@ -34,5 +34,6 @@ Also check out these useful pages relevent to the Quick Setup process
 * [Setup And Authentification](Setup-and-Authentication)
 * [Spotify Service](SpotifyService)
 * [Mobile Spotify Service](MobileSpotifyService)
-* [UI Prefabs:](Examples)
+* [Examples & UI Prefabs:](Examples)
     * [ExamplePlayerController](ExamplePlayerController)
+    * [ExampleSearchController](ExampleSearchController)
