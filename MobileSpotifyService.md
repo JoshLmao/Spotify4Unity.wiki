@@ -12,8 +12,15 @@ For this service, you need to supply:
 * **Auto Connect** - Should the service automatically connect on start
 * **Reuse Auth Token** - Should the service reuse a previous auth token
 * **Auto Reauthorize** - Should the service automatically get new authorization from the user before it runs out
-* **Connection Timeout (s)** - Time in seconds before giving up the attempt to get authorization from the user
-* **Update Frequence (ms)** - Amount of milliseconds inbetween each internal update monitoring the playback (More info [here](Update-Loop))
 * **Editor Debug Authorization** - [More Info](https://github.com/JoshLmao/Spotify4Unity/wiki/Android-Setup#android-editor-debugging)
 
-![](https://i.imgur.com/dJFan4G.png)
+### Advanced Settings
+
+* **Connection Timeout** - Amount of seconds before giving up on the Authentification from the user
+* **Update Frequency Ms** - Amount of milliseconds inbetween each internal update monitoring the playback (More info [here](Update-Loop))
+
+#### Scopes
+
+Scopes define which areas of the Spotify API you want to access. These will be shown to the user when prompting for authorization. **By default, all are selected apart from 'None'**. You can customize these if you want to only use certain parts of the Web API. For more information on which areas can be access with each scope, check out [the official Spotify documentation](https://developer.spotify.com/documentation/general/guides/scopes/)
+
+![](https://i.imgur.com/aKs58D8.png)
