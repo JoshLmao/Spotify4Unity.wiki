@@ -5,6 +5,6 @@ This class contains optional logging information about the plugin. Like which so
 
 ## Include
 
-To include the logs, add "S4U_LOGS" to Unity's **Scripting Define Symbols** inside **Player Settings**
+To include the logs, add "S4U_LOGS" to Unity's **Scripting Define Symbols** inside **Player Settings** and also enable them in the "SpotifyService" or "MobileSpotifyService" script, under "Log Level".
 
 If you don't want these logs, simply remove "S4U_LOGS" from the Scripting Define Symbols
