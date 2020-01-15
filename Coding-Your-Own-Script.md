@@ -7,8 +7,6 @@ Making your own script from the package couldn't be easier. Since we can't use t
 3. Write and if statement to see if e.IsConnected is true
 4. Use the **m_spotifyService** property inside SpotifyUIBase to call the API
 
-![ExampleScript](https://i.imgur.com/oj3DuiD.png)
-
 ```
 using Spotify4Unity;
 using Spotify4Unity.Events;
@@ -33,7 +31,7 @@ public class ExampleScript : SpotifyUIBase
             // Now connected to the API
             // Able to use API calls and get API information
 
-            SongInfo currentSong = m_spotifyService.GetSongInfo();
+            SongInfo currentSong = SpotifyService.GetSongInfo();
             Debug.Log($"The current playing song is {currentSong.Title}");
         }
         else
