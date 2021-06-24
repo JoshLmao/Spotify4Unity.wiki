@@ -74,6 +74,10 @@ public class ExamplePlayerListener : SpotifyPlayerListener
         {
             Debug.Log($"New episode is {fullEpisode.Show.Publisher} - {fullEpisode.Show.Name}");
         }
+        else
+        {
+            Debug.Log("Track is null!");
+        }
     }
 }
 
